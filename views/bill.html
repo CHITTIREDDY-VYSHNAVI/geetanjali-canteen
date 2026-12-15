@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bill - Geetanjali canteen</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>Geetanjali canteen</h1>
+    <p class="subtitle">Tax Invoice / Order Receipt</p>
+
+    <span class="badge">✓ Order saved</span>
+
+    <div class="meta">
+      <div><strong>Order ID:</strong> {{ORDER_ID}}</div>
+      <div><strong>Student:</strong> {{STUDENT_NAME}}</div>
+      <div><strong>Date:</strong> {{ORDER_DATE}}</div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Qty</th>
+          <th>Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{ITEM_ROWS}}
+      </tbody>
+    </table>
+
+    <div class="totals">
+      <div><span>Subtotal</span><span>₹{{SUBTOTAL}}</span></div>
+      <div><span>GST (5%)</span><span>₹{{GST}}</span></div>
+      <div class="grand-total"><span>Total</span><span>₹{{TOTAL}}</span></div>
+    </div>
+
+    <a href="/" class="btn">New order</a>
+  </div>
+</body>
+</html>

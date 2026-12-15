@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geetanjali canteen</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>Geetanjali canteen</h1>
+    <p class="subtitle">Place your food order</p>
+
+    <form action="/bill" method="POST">
+      <div class="form-group">
+        <label for="studentName">Student name</label>
+        <input type="text" id="studentName" name="studentName" placeholder="Ravi Kumar" required />
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <strong>Veg biryani</strong>
+          <div class="subtitle" style="margin:0;">₹120 each</div>
+        </div>
+        <input type="number" name="biryaniQty" min="0" value="0" />
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <strong>Masala dosa</strong>
+          <div class="subtitle" style="margin:0;">₹60 each</div>
+        </div>
+        <input type="number" name="dosaQty" min="0" value="0" />
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <strong>Tea</strong>
+          <div class="subtitle" style="margin:0;">₹15 each</div>
+        </div>
+        <input type="number" name="teaQty" min="0" value="0" />
+      </div>
+
+      <button type="submit" class="btn">Generate bill</button>
+    </form>
+  </div>
+</body>
+</html>

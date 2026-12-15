@@ -1,0 +1,24 @@
+[
+  {
+    "orderId": "ORD-1001",
+    "studentName": "Vyshnavi",
+    "date": "15 Dec 2026, 11:51 pm",
+    "items": [
+      {
+        "name": "Masala dosa",
+        "qty": 1,
+        "price": 60,
+        "total": 60
+      },
+      {
+        "name": "Tea",
+        "qty": 1,
+        "price": 15,
+        "total": 15
+      }
+    ],
+    "subtotal": 75,
+    "gst": 3.75,
+    "total": 78.75
+  }
+]
